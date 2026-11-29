@@ -1,0 +1,5 @@
+model,test_iid,test_shift,val,drop_iid_to_shift
+baseline_lr,0.805,0.2,0.941,0.605
+baseline_lr_coloraug,0.707,0.155,0.82,0.553
+baseline_rf,0.928,0.408,0.963,0.52
+majority_class,0.118,0.076,0.111,0.042

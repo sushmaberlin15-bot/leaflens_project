@@ -1,0 +1,17 @@
+{
+  "best_model": "baseline_rf",
+  "version": "baseline_rf|handcrafted|v1-exif-rgb-224-bilinear|2026-11-28 16:35",
+  "extractor": "handcrafted",
+  "classes": [
+    "healthy",
+    "leaf_spot",
+    "nutrient_stress",
+    "rust"
+  ],
+  "temperature": 0.22403541072319264,
+  "abstain_threshold": 0.5168571428571428,
+  "val_macro_f1": 0.9634146341463414,
+  "preprocess": "v1-exif-rgb-224-bilinear",
+  "holdout_lighting": "warm",
+  "selection_rule": "highest validation macro-F1 (test sets not used)"
+}

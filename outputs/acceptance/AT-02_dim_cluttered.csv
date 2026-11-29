@@ -1,0 +1,41 @@
+image_id,true,clean_status,clean_pred,clean_conf,dim_status,dim_pred,dim_conf,dim_reasons
+IMG00582,rust,ok,rust,0.998,ok,leaf_spot,0.983,
+IMG00025,healthy,ok,healthy,0.999,abstain,leaf_spot,0.992,Image is too dark - retake in better light.
+IMG00213,nutrient_stress,ok,nutrient_stress,1.0,ok,leaf_spot,0.992,
+IMG00201,nutrient_stress,ok,healthy,0.811,abstain,leaf_spot,0.992,Image is too dark - retake in better light.
+IMG00070,healthy,ok,healthy,0.996,abstain,leaf_spot,0.992,Image is too dark - retake in better light.
+IMG00509,rust,ok,rust,0.985,abstain,leaf_spot,0.993,Image is too dark - retake in better light.
+IMG00056,healthy,ok,healthy,1.0,ok,leaf_spot,0.992,
+IMG00189,nutrient_stress,ok,nutrient_stress,1.0,ok,leaf_spot,0.936,
+IMG00049,healthy,ok,healthy,0.987,abstain,leaf_spot,0.992,Image is too dark - retake in better light.
+IMG00510,rust,ok,rust,0.996,abstain,leaf_spot,0.994,Image is too dark - retake in better light.
+IMG00670,rust,ok,rust,0.955,abstain,leaf_spot,0.991,Image is too dark - retake in better light.
+IMG00475,leaf_spot,ok,leaf_spot,1.0,abstain,leaf_spot,0.993,Image is too dark - retake in better light.
+IMG00382,leaf_spot,ok,leaf_spot,1.0,abstain,leaf_spot,0.993,Image is too dark - retake in better light.
+IMG00602,rust,ok,rust,1.0,abstain,leaf_spot,0.991,Image is too dark - retake in better light.
+IMG00669,rust,ok,rust,0.996,abstain,leaf_spot,0.992,Image is too dark - retake in better light.
+IMG00474,leaf_spot,ok,leaf_spot,1.0,abstain,leaf_spot,0.99,Image is too dark - retake in better light.
+IMG00325,nutrient_stress,ok,nutrient_stress,0.999,abstain,leaf_spot,0.991,Image is too dark - retake in better light.
+IMG00601,rust,ok,rust,1.0,ok,leaf_spot,0.988,
+IMG00384,leaf_spot,ok,leaf_spot,1.0,abstain,leaf_spot,0.992,Image is too dark - retake in better light.
+IMG00531,rust,ok,rust,0.989,ok,leaf_spot,0.991,
+IMG00069,healthy,ok,healthy,0.999,abstain,leaf_spot,0.996,Image is too dark - retake in better light.
+IMG00278,nutrient_stress,ok,nutrient_stress,0.968,abstain,leaf_spot,0.99,Image is too dark - retake in better light.
+IMG00345,leaf_spot,ok,leaf_spot,0.996,ok,leaf_spot,0.99,
+IMG00216,nutrient_stress,ok,nutrient_stress,1.0,abstain,leaf_spot,0.991,Image is too dark - retake in better light.
+IMG00055,healthy,ok,healthy,1.0,ok,leaf_spot,0.946,
+IMG00476,leaf_spot,ok,leaf_spot,1.0,abstain,leaf_spot,0.989,Image is too dark - retake in better light.
+IMG00051,healthy,ok,leaf_spot,0.587,abstain,leaf_spot,0.988,Image is too dark - retake in better light.
+IMG00332,nutrient_stress,ok,nutrient_stress,0.74,abstain,leaf_spot,0.991,Image is too dark - retake in better light.
+IMG00279,nutrient_stress,ok,nutrient_stress,0.998,abstain,leaf_spot,0.993,Image is too dark - retake in better light.
+IMG00328,nutrient_stress,ok,nutrient_stress,0.998,abstain,leaf_spot,0.992,Image is too dark - retake in better light.
+IMG00358,leaf_spot,ok,leaf_spot,1.0,abstain,leaf_spot,0.991,Image is too dark - retake in better light.
+IMG00357,leaf_spot,ok,leaf_spot,1.0,abstain,leaf_spot,0.991,Image is too dark - retake in better light.
+IMG00147,healthy,ok,healthy,1.0,abstain,healthy,0.405,Image is too dark - retake in better light. | Confidence 0.41 is below the abstention threshold 0.52.
+IMG00347,leaf_spot,ok,leaf_spot,0.996,ok,leaf_spot,0.992,
+IMG00327,nutrient_stress,ok,nutrient_stress,1.0,abstain,leaf_spot,0.993,Image is too dark - retake in better light.
+IMG00053,healthy,ok,healthy,0.999,ok,leaf_spot,0.725,
+IMG00378,leaf_spot,ok,leaf_spot,0.999,abstain,leaf_spot,0.991,Image is too dark - retake in better light.
+IMG00439,leaf_spot,ok,leaf_spot,0.992,ok,leaf_spot,0.988,
+IMG00190,nutrient_stress,ok,nutrient_stress,0.991,ok,leaf_spot,0.95,
+IMG00530,rust,ok,rust,0.993,ok,leaf_spot,0.994,

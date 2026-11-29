@@ -1,0 +1,8 @@
+field,action,rows_affected
+label,strip/lowercase/underscore normalisation,27
+lighting_group,strip/lowercase/underscore normalisation,14
+location_group,strip/lowercase/underscore normalisation,448
+capture_device,strip/lowercase/underscore normalisation,682
+annotator,missing -> 'unknown',14
+license,missing licence -> excluded (CP-1),3
+raw files,left untouched in data/raw,682
