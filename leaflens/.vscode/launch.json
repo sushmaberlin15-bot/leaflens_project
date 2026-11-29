@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Run full pipeline (demo data)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run_pipeline.py", "args": ["--demo", "--skip-transfer"], "console": "integratedTerminal"},
+    {"name": "Run full pipeline (your data)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run_pipeline.py", "console": "integratedTerminal"},
+    {"name": "Current script", "type": "debugpy", "request": "launch", "program": "${file}", "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+    {"name": "Predict CLI (edit image path)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/predict_cli.py", "args": ["data/raw/images/IMG00005.jpg"], "console": "integratedTerminal"}
+  ]
+}

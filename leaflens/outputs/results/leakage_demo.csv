@@ -1,0 +1,3 @@
+split_type,macro_f1,plants_in_both_train_and_test,n_test
+image-level (leaky),0.991,89,121
+plant-level (correct),0.928,0,87

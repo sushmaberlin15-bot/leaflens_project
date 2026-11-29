@@ -1,0 +1,44 @@
+{
+  "AT-01": {
+    "plants_with_multiple_images": 165,
+    "plants_in_more_than_one_partition": 0,
+    "dropped_by_leak_guard": 27,
+    "PASS": true
+  },
+  "AT-02": {
+    "n": 40,
+    "abstain_rate_dim": 0.675,
+    "abstain_rate_clean": 0.0,
+    "mean_conf_clean": 0.974175,
+    "mean_conf_dim": 0.9664000000000001,
+    "wrong_and_not_abstained": 10,
+    "PASS": true
+  },
+  "AT-03": {
+    "table": [
+      {
+        "model": "baseline_lr",
+        "acc_test_iid": 0.805,
+        "acc_test_shift": 0.233,
+        "acc_iid_simulated_warm_0.5": 0.517,
+        "acc_iid_simulated_warm_1.0": 0.299
+      },
+      {
+        "model": "baseline_lr_coloraug",
+        "acc_test_iid": 0.713,
+        "acc_test_shift": 0.227,
+        "acc_iid_simulated_warm_0.5": 0.77,
+        "acc_iid_simulated_warm_1.0": 0.425
+      },
+      {
+        "model": "baseline_rf",
+        "acc_test_iid": 0.931,
+        "acc_test_shift": 0.477,
+        "acc_iid_simulated_warm_0.5": 0.862,
+        "acc_iid_simulated_warm_1.0": 0.54
+      }
+    ],
+    "PASS": true,
+    "note": "PASS = comparison by capture condition produced; discuss the drop + mitigations in the report (colour augmentation, gray-world white balance via LEAFLENS_GRAYWORLD=1, more devices in training)."
+  }
+}

@@ -1,0 +1,19 @@
+name: leaflens
+channels: [conda-forge, pytorch]
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - scikit-image
+  - matplotlib
+  - pillow
+  - joblib
+  - tabulate
+  - pytest
+  - pytorch
+  - torchvision
+  - pip
+  - pip:
+      - streamlit
